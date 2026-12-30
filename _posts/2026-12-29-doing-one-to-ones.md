@@ -22,10 +22,10 @@ updates?
 
 Now that I manage a team of four, I spend more time thinking about these
 questions. I believe that the reason is threefold:
-* There is no trust between people or that the process will lead to change
-* Expectations between both parties are unclear
-* Neither party comes properly prepared to the meeting when both should prepare
-albeit differently.
+* People don't trust each other, or don't trust that the process will lead to
+  change
+* Expectations are unclear on both sides
+* Neither party comes properly prepared, when both should, albeit differently
 
 In this blogpost, I want to explore how I try to make them
 meaningful as a manager, given that I have written about them as a managee.
@@ -61,8 +61,8 @@ Then I will talk about my previous work experiences and the relationships I
 had with my managers. I provide examples of how I failed to explain what I
 needed, and what the result of that was. I try to show that I have had my fair
 share of failures and difficulties managing my career, and that this moment here
-is both of us trying to work together so that it doesn't happen to my managee.
-So that they avoid mistakes I made before.
+is both of us trying to work together so that it doesn't happen to my managee,
+and they avoid the mistakes I made.
 
 So far, this has worked for me - I build deep relationships with colleagues who
 have become friends. And ultimately, as a good manager or friend, you want them to
@@ -76,14 +76,14 @@ my expectations. I share my blogpost and ask them to read it - do they agree or
 do they see one to ones differently? That helps me start the conversations to
 align where we want to go next.
 
-Then I share a default agenda for the meeting, and I make sure to say things that I believe are
-very important.
+Then I share a default agenda for the meeting, and I make sure to share the
+rules I believe are very important.
 
 The agenda consists of:
 * Their talking points, or mine
 * Wins to fill in their brag document
-* Difficultis so that we can improve
-* Articles / General questions
+* Difficulties, so that we can improve
+* Articles or general questions
 
 And my rules:
 
@@ -125,15 +125,19 @@ better than not talking enough.
 ---
 
 So, am I the manager I wanted to have when I wrote the first blogpost? Maybe.
-I am trying to improve hoping that I am moving towards that goal.
+I am trying to improve, and I hope I am moving towards that goal.
 
-However, what I must say is that I learned a lot by being on the other side,
-and as a managee I must not have been easy to manage. I believe I used to ask
+With these foundations I have seen my managees grow in
+their responsibility, in the way they interact in the one to ones, and in
+what they achieve. Hopefully I had a part in that growth.
+
+I also learned a lot by being on the other side: as a managee, I must not have
+been easy to manage. I believe I used to ask
 for a lot without putting in an equal amount of effort. It got better after the
-fist blogpost, but rereading some of the comments on Hacker News made me realise
-they were right and I lacked maturity. Self awareness is the most important first
-step towards self improvement.
+first blogpost, but rereading some of the comments on Hacker News made me realise
+they were right and I lacked maturity.
 
-What I will say is that with these foundations I have seen my managees grow in
-their responsibility, in the way they interact in the one to ones, and achieving
-more and more. Hopefully I had a part in that growth.
+Self-awareness is the most important first step towards self-improvement. That's
+why I write. It allows me to inspect what I think, put it into words, and come
+back to it in a few months or years to see whether my values and behaviours stood
+the test of time, or how they have shifted.
